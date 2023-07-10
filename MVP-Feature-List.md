@@ -27,4 +27,5 @@ Nile, an e-commerce app, is a website to purchase items.
 # Bonus Features
 ## 7. Prime Membership
    * Users can become a prime member to decrease shipping time
-
+## 8. Wishlists
+   * Users can create a wishlist of items
