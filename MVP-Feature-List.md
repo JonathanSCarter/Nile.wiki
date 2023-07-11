@@ -10,6 +10,8 @@ Nile, an e-commerce app, is a website to purchase items.
 ## 3. Items
    * Users can search items
    * Users can view items
+   * Users can create items to be sold
+   * Users can remove items they no longer wish to be sold
 ## 4. Cart
    * Logged in users can add items to their cart
    * Logged in users can edit their cart
